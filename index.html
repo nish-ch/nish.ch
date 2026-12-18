@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nish.ch by Nishant Mandal</title>
+  <link rel="icon" type="image/png" href="content/favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --board: #18181b;
+      --card: #222226;
+      --chalk: #faf7f0;
+      --muted: #b8b3a8;
+      --yellow: #fde047;
+      --pink: #f9a8d4;
+      --cyan: #67e8f9;
+      --lime: #bef264;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 40px 20px;
+      color: var(--chalk);
+      font-family: "Plus Jakarta Sans", sans-serif;
+      background: #000000;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 480px;
+      padding: 36px 26px 30px;
+      text-align: center;
+      background: var(--card);
+      border: 2px solid var(--chalk);
+      border-radius: 28px 22px 26px 24px;
+      box-shadow: 6px 6px 0 var(--yellow);
+    }
+
+    .avatar-ring {
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 16px;
+      padding: 5px;
+      border: 2.5px dashed var(--yellow);
+      border-radius: 52% 48% 46% 54% / 48% 54% 46% 52%;
+    }
+
+    .avatar-ring img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: 2px solid var(--chalk);
+      border-radius: 50%;
+    }
+
+    h1 {
+      margin-bottom: 6px;
+      font: 700 1.8rem "Fraunces", Georgia, serif;
+    }
+
+    .highlight-word {
+      display: inline-block;
+      padding: 0 8px;
+      color: var(--board);
+      background: var(--yellow);
+      border-radius: 8px 12px 9px 11px;
+      transform: rotate(-1.5deg);
+    }
+
+    .bio {
+      max-width: 36ch;
+      margin: 10px auto 14px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.55;
+    }
+
+    .pointer-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+      color: var(--cyan);
+      font: 700 1.35rem "Caveat", cursive;
+      transform: rotate(-2deg);
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .social-btn {
+      display: grid;
+      width: 60px;
+      height: 60px;
+      place-items: center;
+      color: var(--chalk);
+      background: var(--board);
+      border: 2px solid var(--chalk);
+      border-radius: 20px 16px 22px 18px;
+      box-shadow: 3px 3px 0 var(--chalk);
+      text-decoration: none;
+      transition: transform 150ms ease, background 150ms ease,
+        color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .social-btn i {
+      font-size: 26px;
+    }
+
+    .social-btn:hover {
+      transform: translate(-2px, -3px) rotate(2deg);
+    }
+
+    .social-btn:nth-child(1):hover {
+      color: var(--board);
+      background: var(--yellow);
+      box-shadow: 5px 5px 0 var(--pink);
+    }
+
+    .social-btn:nth-child(2):hover {
+      color: var(--board);
+      background: var(--cyan);
+      box-shadow: 5px 5px 0 var(--yellow);
+    }
+
+    .social-btn:nth-child(3):hover {
+      color: var(--board);
+      background: var(--lime);
+      box-shadow: 5px 5px 0 var(--cyan);
+    }
+
+    .social-btn:nth-child(4):hover {
+      color: var(--board);
+      background: var(--pink);
+      box-shadow: 5px 5px 0 var(--lime);
+    }
+
+    footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar-ring">
+      <img
+        src="content/myself.jpg?auto=format&fit=crop&w=256&q=80"
+        alt="nish.ch">
+    </div>
+
+    <h1>hey, i'm <span class="highlight-word">Nishant</span></h1>
+    <p class="bio">
+      a pseudo-nerd turned aspiring diplomat. i identify myself as an explorer
+      and love to delve into the depth of science, tech &amp; philosophy.
+    </p>
+
+    <div class="pointer-note">
+      <span>find me around the web</span>
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <path d="M6 5c5 1 9 5 10 12M12 14l4 4 3-4"></path>
+      </svg>
+    </div>
+
+    <nav class="socials" aria-label="Social links">
+      <a class="social-btn" href="https://bsky.app/profile/nish.ch" target="_blank" rel="noopener noreferrer" aria-label="bluesky">
+        <i class="fa-brands fa-bluesky" aria-hidden="true"></i>
+      </a>
+      <a class="social-btn" href="https://github.com/nish-ch" target="_blank" rel="noopener noreferrer" aria-label="git">
+        <i class="fa-brands fa-git" aria-hidden="true"></i>
+      </a>
+      <a class="social-btn" href="https://pckt.blog" target="_blank" rel="noopener noreferrer" aria-label="blog">
+        <i class="fa-solid fa-book" aria-hidden="true"></i>
+      </a>
+      <a class="social-btn" href="mailto:ask@nish.ch" aria-label="Email">
+        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
+
